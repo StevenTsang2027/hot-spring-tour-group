@@ -1,26 +1,27 @@
 {
-  "name": "六人溫泉團",
-  "short_name": "六人溫泉團",
-  "description": "12月25至27日聖誕溫泉團：集合時間、三日行程、天氣同行李清單。",
-  "lang": "zh-Hant",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#f7f0dd",
-  "theme_color": "#f7f0dd",
+  "description": "12月25至27日聖誕溫泉團：集合時間、三日行程、天氣同行李清單。",
+  "display": "standalone",
   "icons": [
     {
-      "src": "icon-192.png?v=12",
+      "src": "icon-192.png?v=13",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png?v=12",
+      "src": "icon-512.png?v=13",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "./",
+  "lang": "zh-Hant",
+  "name": "八人溫泉團",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "八人溫泉團",
+  "start_url": "./",
+  "theme_color": "#f7f0dd"
 }
